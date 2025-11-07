@@ -50,3 +50,18 @@ npm run preview
 - Emergency Requests: Quick access to emergency childcare support
 - Responsive Design: Works on desktop and mobile devices
 
+## Deploying to GitHub
+
+### Initial Setup
+
+1. Create a new repository on GitHub (don't initialize with README, .gitignore, or license)
+
+2. Add the remote and push:
+```bash
+git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+git branch -M main
+git push -u origin main
+```
+
+Replace `YOUR_USERNAME` and `YOUR_REPO_NAME` with your actual GitHub username and repository name.
+
